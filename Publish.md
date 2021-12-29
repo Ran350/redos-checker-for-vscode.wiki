@@ -11,4 +11,7 @@ vsce package
 ```
 
 # Publish
-Publish from [marketplace.visualstudio.com](https://marketplace.visualstudio.com/manage/publishers/ran350).
+Access from [marketplace.visualstudio.com](https://marketplace.visualstudio.com/manage/publishers/ran350).
+Sign in by `dev***@***` account.
+
+And publish `This extension's section > More Actions > Update`

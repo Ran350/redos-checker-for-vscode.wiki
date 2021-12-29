@@ -1,0 +1,14 @@
+# Install VSCE
+If vsce is not installed, run the following.
+```sh
+npm install -g vsce
+```
+
+# Build VSIX
+To make packaged extension in a VSIX file format, run the following command.
+```sh
+vsce package
+```
+
+# Publish
+Publish from [marketplace.visualstudio.com](https://marketplace.visualstudio.com/manage/publishers/ran350).
